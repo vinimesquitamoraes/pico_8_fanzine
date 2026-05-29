@@ -2,6 +2,11 @@
 
 [ext_resource type="Texture2D" uid="uid://df22khl61tcf8" path="res://assets/PNG/Scroling_BG.png" id="1_nyyg4"]
 [ext_resource type="Shader" uid="uid://bdsrkuv6eorqr" path="res://resources/galeria.gdshader" id="1_tkvo3"]
+[ext_resource type="PackedScene" uid="uid://erqbk8uudvvs" path="res://scenes/cartucho.tscn" id="3_vphex"]
+[ext_resource type="Texture2D" uid="uid://2wrbvucl22de" path="res://assets/PNG/Capa_1.png" id="4_436aw"]
+[ext_resource type="Texture2D" uid="uid://cqvpnqb3e2qwa" path="res://assets/PNG/Capa_3.png" id="5_m6ac6"]
+[ext_resource type="Texture2D" uid="uid://dintprd442wcd" path="res://assets/PNG/Capa_4.png" id="5_miufn"]
+[ext_resource type="Texture2D" uid="uid://3bx3kl58c4ng" path="res://assets/PNG/Capa_2.png" id="6_miufn"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_sq2hg"]
 shader = ExtResource("1_tkvo3")
@@ -36,3 +41,44 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.8117647)
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1868686883]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -162.0
+offset_top = -102.5
+offset_right = 162.0
+offset_bottom = 102.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.5, 1.5)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 20
+columns = 2
+
+[node name="Cartucho" parent="GridContainer" unique_id=1492582688 instance=ExtResource("3_vphex")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+nome_jogo = "Sonic The Hedgehog 3"
+capa_texture = ExtResource("4_436aw")
+
+[node name="Cartucho2" parent="GridContainer" unique_id=468903269 instance=ExtResource("3_vphex")]
+layout_mode = 2
+nome_jogo = "Mario Bros"
+capa_texture = ExtResource("5_miufn")
+
+[node name="Cartucho3" parent="GridContainer" unique_id=133710636 instance=ExtResource("3_vphex")]
+layout_mode = 2
+nome_jogo = "Crash Bandicoot"
+capa_texture = ExtResource("5_m6ac6")
+
+[node name="Cartucho4" parent="GridContainer" unique_id=817392404 instance=ExtResource("3_vphex")]
+layout_mode = 2
+nome_jogo = "Metal Gear: Solid"
+capa_texture = ExtResource("6_miufn")

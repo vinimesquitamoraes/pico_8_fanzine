@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dermldh7w7cjq"
-path="res://.godot/imported/pico_8_fanzine.icon.png-93bab5ed1f3dc1eec99bdeccb281e2bb.ctex"
+uid="uid://3bx3kl58c4ng"
+path="res://.godot/imported/Capa_2.png-00d2a81aee0d39f3b72bef3953dc32c1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://builds/pico_8_fanzine.icon.png"
-dest_files=["res://.godot/imported/pico_8_fanzine.icon.png-93bab5ed1f3dc1eec99bdeccb281e2bb.ctex"]
+source_file="res://assets/PNG/Capa_2.png"
+dest_files=["res://.godot/imported/Capa_2.png-00d2a81aee0d39f3b72bef3953dc32c1.ctex"]
 
 [params]
 
