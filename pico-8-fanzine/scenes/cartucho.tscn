@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://erqbk8uudvvs"]
+
+[ext_resource type="Texture2D" uid="uid://yb6x06otk4qa" path="res://assets/PNG/pico_8_default_cartdrige.png" id="1_frt6q"]
+[ext_resource type="Script" uid="uid://dfxrk6hhc02ay" path="res://scripts/cartucho.gd" id="2_7hk28"]
+[ext_resource type="FontFile" uid="uid://che6l00jvwm6g" path="res://assets/fonts/PICO-8.ttf" id="3_i26c3"]
+[ext_resource type="Texture2D" uid="uid://3bx3kl58c4ng" path="res://assets/PNG/Capa_2.png" id="3_stwnr"]
+
+[node name="Cartucho" type="NinePatchRect" unique_id=1492582688]
+custom_minimum_size = Vector2(160, 205)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = -102.5
+offset_right = 80.0
+offset_bottom = 102.5
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+mouse_filter = 0
+texture = ExtResource("1_frt6q")
+region_rect = Rect2(0, 0, 160, 205)
+patch_margin_left = 16
+patch_margin_top = 24
+patch_margin_right = 16
+patch_margin_bottom = 53
+script = ExtResource("2_7hk28")
+"descrição" = null
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2109531931]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 53
+
+[node name="Capa" type="TextureRect" parent="MarginContainer" unique_id=320234112]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("3_stwnr")
+expand_mode = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1483853493]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 164.5
+offset_right = 145.0
+offset_bottom = 170.5
+mouse_filter = 2
+
+[node name="Nome" type="Label" parent="VBoxContainer" unique_id=1596915114]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_i26c3")
+theme_override_font_sizes/font_size = 5
+text = "Nomer
+"
+
+[node name="Description Appear" type="Control" parent="." unique_id=2035714530]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+grow_vertical = 0
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
