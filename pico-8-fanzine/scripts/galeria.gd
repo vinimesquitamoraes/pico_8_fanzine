@@ -5,6 +5,7 @@ extends Control
 @onready var hint: Hint = $Hint
 
 func _ready() -> void:
+	hint.hide()
 	connect_cartdriges_to_hint()
 	
 func connect_cartdriges_to_hint():

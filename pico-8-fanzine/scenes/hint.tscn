@@ -50,11 +50,55 @@ tracks/0/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"show"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_xbfnf"]
+resource_name = "fade_out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"hide"
+}]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_svhee"]
 _data = {
 &"RESET": SubResource("Animation_svhee"),
-&"fade_in": SubResource("Animation_y6mcn")
+&"fade_in": SubResource("Animation_y6mcn"),
+&"fade_out": SubResource("Animation_xbfnf")
 }
 
 [node name="Hint" type="MarginContainer" unique_id=803737837]
@@ -143,3 +187,5 @@ autowrap_mode = 3
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=88140765]
 unique_name_in_owner = true
 libraries/ = SubResource("AnimationLibrary_svhee")
+
+[connection signal="pressed" from="Hint/Close" to="." method="_on_close_pressed"]

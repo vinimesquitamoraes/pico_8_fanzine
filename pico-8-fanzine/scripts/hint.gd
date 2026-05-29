@@ -16,13 +16,15 @@ func _ready() -> void:
 	description.append("")
 
 func show_hint(which_title_:String,which_description_:String,where_:Vector2):
+	if tween: tween.kill()
+	description_label.text = ""
 	position = where_
 	titulo.text = which_title_
 	description[0] = which_description_
 	animation_player.play("fade_in")
 	await animation_player.animation_finished
 	say(description[0])
-	
+
 func skip_animation_or_say_next_line():
 	if tween and tween.is_running():
 		tween.kill()
@@ -63,3 +65,7 @@ func say(text:String):
 func _reveal_char(v:int):
 	if description_label.visible_characters==v:return
 	description_label.visible_characters = v
+
+
+func _on_close_pressed() -> void:
+	animation_player.play("fade_out")
