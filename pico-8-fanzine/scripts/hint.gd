@@ -15,10 +15,9 @@ var description_index:int = 0
 func _ready() -> void:
 	description.append("")
 
-func show_hint(which_title_:String,which_description_:String,where_:Vector2):
+func show_hint(which_title_:String,which_description_:String):
 	if tween: tween.kill()
 	description_label.text = ""
-	position = where_
 	titulo.text = which_title_
 	description[0] = which_description_
 	animation_player.play("fade_in")

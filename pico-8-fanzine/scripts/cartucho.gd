@@ -30,4 +30,4 @@ func _ready() -> void:
 func _on_gui_input(event: InputEvent) -> void:
 	if event is not InputEventMouseButton:return
 	if not (event.button_index == MOUSE_BUTTON_LEFT and event.pressed):return
-	clicked.emit(nome.text, descrição,description_appear.global_position)
+	clicked.emit(nome.text, descrição)

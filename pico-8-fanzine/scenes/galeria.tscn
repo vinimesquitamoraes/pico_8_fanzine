@@ -23,6 +23,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
 script = ExtResource("1_rcimc")
 
 [node name="Scrolling_BG" type="TextureRect" parent="." unique_id=862452156]
@@ -52,13 +53,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -162.0
-offset_top = -102.5
-offset_right = 162.0
-offset_bottom = 102.5
+offset_left = -170.0
+offset_top = -394.0
+offset_right = 170.0
+offset_bottom = 36.0
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(1.5, 1.5)
+scale = Vector2(2, 2)
 pivot_offset_ratio = Vector2(0.5, 0.5)
 theme_override_constants/h_separation = 20
 theme_override_constants/v_separation = 20
@@ -93,7 +94,8 @@ capa_texture = ExtResource("6_miufn")
 
 [node name="Hint" parent="." unique_id=803737837 instance=ExtResource("8_miufn")]
 layout_mode = 1
-offset_left = -124.0
-offset_top = -484.0
-offset_right = 130.0
-offset_bottom = -382.0
+offset_left = -256.0
+offset_top = 277.0
+offset_right = -2.0
+offset_bottom = 379.0
+scale = Vector2(2, 2)
