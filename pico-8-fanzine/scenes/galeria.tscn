@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://b4q8kjvjtq5pu"]
+
+[ext_resource type="Texture2D" uid="uid://df22khl61tcf8" path="res://assets/PNG/Scroling_BG.png" id="1_nyyg4"]
+[ext_resource type="Shader" uid="uid://bdsrkuv6eorqr" path="res://resources/galeria.gdshader" id="1_tkvo3"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sq2hg"]
+shader = ExtResource("1_tkvo3")
+shader_parameter/motion = Vector2(50, 50)
+shader_parameter/scale = 4.0
+shader_parameter/offset = Vector2(0, 0)
+
+[node name="Galeria" type="Control" unique_id=1783369933]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Scrolling_BG" type="TextureRect" parent="." unique_id=862452156]
+material = SubResource("ShaderMaterial_sq2hg")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_nyyg4")
+stretch_mode = 6
+
+[node name="Black_Overlay" type="ColorRect" parent="Scrolling_BG" unique_id=1357583687]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.8117647)
