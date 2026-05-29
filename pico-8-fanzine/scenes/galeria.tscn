@@ -1,12 +1,14 @@
 [gd_scene format=3 uid="uid://b4q8kjvjtq5pu"]
 
 [ext_resource type="Texture2D" uid="uid://df22khl61tcf8" path="res://assets/PNG/Scroling_BG.png" id="1_nyyg4"]
+[ext_resource type="Script" uid="uid://cdxuyl4p6s2uq" path="res://scripts/galeria.gd" id="1_rcimc"]
 [ext_resource type="Shader" uid="uid://bdsrkuv6eorqr" path="res://resources/galeria.gdshader" id="1_tkvo3"]
 [ext_resource type="PackedScene" uid="uid://erqbk8uudvvs" path="res://scenes/cartucho.tscn" id="3_vphex"]
 [ext_resource type="Texture2D" uid="uid://2wrbvucl22de" path="res://assets/PNG/Capa_1.png" id="4_436aw"]
 [ext_resource type="Texture2D" uid="uid://cqvpnqb3e2qwa" path="res://assets/PNG/Capa_3.png" id="5_m6ac6"]
 [ext_resource type="Texture2D" uid="uid://dintprd442wcd" path="res://assets/PNG/Capa_4.png" id="5_miufn"]
 [ext_resource type="Texture2D" uid="uid://3bx3kl58c4ng" path="res://assets/PNG/Capa_2.png" id="6_miufn"]
+[ext_resource type="PackedScene" uid="uid://dcyf3j3j08nen" path="res://scenes/hint.tscn" id="8_miufn"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_sq2hg"]
 shader = ExtResource("1_tkvo3")
@@ -21,6 +23,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_rcimc")
 
 [node name="Scrolling_BG" type="TextureRect" parent="." unique_id=862452156]
 material = SubResource("ShaderMaterial_sq2hg")
@@ -67,18 +70,30 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 nome_jogo = "Sonic The Hedgehog 3"
 capa_texture = ExtResource("4_436aw")
+"descrição" = "A história de Sonic the Hedgehog 3 começa logo após os eventos do segundo jogo. O vilão Dr. Eggman tem sua estação espacial Death Egg caída e danificada na Ilha dos Anjos. Para consertar a nave e recuperar as Esmeraldas do Caos, ele engana Knuckles, o guardião da ilha, fazendo-o acreditar que Sonic e Tails são os verdadeiros vilões.
+"
 
 [node name="Cartucho2" parent="GridContainer" unique_id=468903269 instance=ExtResource("3_vphex")]
 layout_mode = 2
 nome_jogo = "Mario Bros"
 capa_texture = ExtResource("5_miufn")
+"descrição" = "O clássico Super Mario Bros. foi lançado originalmente no Japão em 13 de setembro de 1985 para o console Famicom. Naquela época, o jogo não teve um lançamento oficial no Brasil até 1993 com a chegada oficial da Nintendo em parceria com uma empresa brasileira Gradiente."
 
 [node name="Cartucho3" parent="GridContainer" unique_id=133710636 instance=ExtResource("3_vphex")]
 layout_mode = 2
 nome_jogo = "Crash Bandicoot"
 capa_texture = ExtResource("5_m6ac6")
+"descrição" = "O primeiro Crash Bandicoot chegou oficialmente ao Brasil em setembro de 1996, simultaneamente com o seu lançamento na América do Norte. O jogo foi desenvolvido pela Naughty Dog e distribuído pela Sony para o console original da marca, o PlayStation 1. "
 
 [node name="Cartucho4" parent="GridContainer" unique_id=817392404 instance=ExtResource("3_vphex")]
 layout_mode = 2
 nome_jogo = "Metal Gear: Solid"
 capa_texture = ExtResource("6_miufn")
+"descrição" = "A história de Metal Gear Solid 1 acompanha o agente Solid Snake, convocado para se infiltrar na base de Shadow Moses no Alasca. Sua missão: deter a FOXHOUND, uma unidade de forças especiais renegada que ameaça lançar um ataque nuclear com o mecha Metal Gear REX e exige os restos mortais de Big Boss. "
+
+[node name="Hint" parent="." unique_id=803737837 instance=ExtResource("8_miufn")]
+layout_mode = 1
+offset_left = -124.0
+offset_top = -484.0
+offset_right = 130.0
+offset_bottom = -382.0
